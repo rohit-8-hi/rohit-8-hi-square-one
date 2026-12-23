@@ -1,6 +1,6 @@
 # Square One Task 1 — Chess Elo Prediction
 
-- **Candidate Name:** Rohit Sai P
+- **Name:** Rohit Sai P
 - **Roll Number:** 260107072
 - **Task Attempted:** Task 1 only (Task 2 bonus not attempted)
 
